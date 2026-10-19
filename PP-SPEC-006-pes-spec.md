@@ -5,7 +5,7 @@
 **Document ID:** PP-SPEC-006
 **Version:** 1.1
 **Status:** Published
-**License:** Greater Good Commercial License 1.0 (GGL-C-1.0); text CC BY 4.0 under Part S. See LICENSE.md.
+**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)
 **Repository:** <https://github.com/proofprotocol>
 **Published:** 2026-07-12
@@ -22,7 +22,7 @@ PES is the quantitative layer of the Proof Economy™. It answers the question: 
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Nebulonium, Inc. / HACKERverse and the Proof Economy™ Standards Alliance (PESA).
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Nebulonium, Inc. / HACKERverse and the Proof Economy™ Standards Alliance (PESA).
 
 ---
 
@@ -414,7 +414,7 @@ This document has no IANA considerations.
 - Proof Protocol™ Specification (PP-SPEC-001): <https://github.com/proofprotocol>
 - Proof Validity Specification (PP-SPEC-002): <https://github.com/proofprotocol>
 - MITRE ATT&CK Framework: <https://attack.mitre.org>
-- Creative Commons CC BY 4.0: <https://creativecommons.org/licenses/by/4.0/>
+- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
 
 ---
 
@@ -428,5 +428,5 @@ Proof Economy™ Standards Alliance (PESA)
 
 ---
 
-*Copyright 2026 Nebulonium, Inc. dba HACKERverse. Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*Copyright 2026 Nebulonium, Inc. dba HACKERverse. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 *ProofStamp™ is a certification mark of Nebulonium, Inc.*
