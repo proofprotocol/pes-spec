@@ -27,7 +27,7 @@ PES is the quantitative layer of the Proof Economy™. It answers the question: 
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Nebulonium, Inc. / HACKERverse and the Proof Economy™ Standards Alliance (PESA).
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod and the Proof Economy™ Standards Alliance (PESA).
 
 ---
 
@@ -443,5 +443,5 @@ contact@proofeconomy.foundation
 
 ---
 
-*Copyright 2026 Nebulonium, Inc. dba HACKERverse. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
-*ProofStamp™ is a certification mark of Nebulonium, Inc.*
+*Copyright 2026 Craig Thomas Ellrod. Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+*ProofStamp™ is a certification mark of Craig Thomas Ellrod.*

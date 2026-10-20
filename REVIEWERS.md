@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: Proof of Efficacy Score (PES) Specification
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
