@@ -6,14 +6,14 @@
 **Version:** 1.1  
 **Status:** Published  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)  
+**Maintained by:** Craig Thomas Ellrod  
 **Repository:** https://github.com/proofprotocol  
 **Published:** 2026-07-12  
 
 ## Cite as
 
 Ellrod, C. (2026). PP-SPEC-006: Proof of Efficacy Score (PES) Specification.
-Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21379780
+Zenodo. https://doi.org/10.5281/zenodo.21379780
 
 ---
 
@@ -27,7 +27,7 @@ PES is the quantitative layer of the Proof Economy™. It answers the question: 
 
 ## Status of This Document
 
-This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod and the Proof Economy™ Standards Alliance (PESA).
+This document is a published specification of the Proof Protocol™. It is released under the Apache License 2.0 License (Apache License 2.0). You are free to share, implement, and build on it for any purpose including commercially, provided attribution is given to Craig Thomas Ellrod.
 
 ---
 
@@ -435,11 +435,10 @@ A conforming implementation MUST be able to ignore an unknown extension and stil
 
 ## 14. Authors
 
-Proof Economy™ Standards Alliance (PESA)  
-https://proofeconomy.foundation  
-contact@proofeconomy.foundation  
+Craig Thomas Ellrod (ORCID iD 0009-0004-1058-7666)  
+CraigEllrod@gmail.com
 
-*This specification is maintained by PESA. Governance of this specification follows the PESA practitioner-led model. Vendors may contribute but do not govern.*
+*This specification is maintained by Craig Thomas Ellrod. Governance is planned to move to the Proof Economy Standards Alliance (PESA), a practitioner-led body that is not yet formed. Vendors may contribute but do not govern.*
 
 ---
 
